@@ -1,1 +1,1 @@
-test
+This contain the text record of bug tracking and attempts to study it for the mid-term contribution summery of Edwin Gu.
